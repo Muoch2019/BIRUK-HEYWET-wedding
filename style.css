@@ -587,11 +587,11 @@ h2 {
 }
 
 .thankyou-message {
-    max-width: 400px;
+    max-width: 100px;
     color: #cbb995;
     font-family: Georgia, serif;
     font-style: italic;
-    line-height: 1.8;
+    line-height: 0.1;
 }
 
 .thankyou-names {

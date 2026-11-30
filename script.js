@@ -315,9 +315,11 @@ async function shareEvent() {
     }
 }
 
+
 // WEDDING COUNTDOWN
-const weddingDate =
-    new Date("2026-12-25T10:00:00+03:00").getTime();
+const weddingDate = new Date(
+    "2027-01-31T10:00:00+03:00"
+).getTime();
 
 let countdownTimer;
 
@@ -347,5 +349,7 @@ function updateCountdown() {
     document.getElementById("seconds").textContent =
         Math.floor((distance / 1000) % 60);
 }
+
 updateCountdown();
 countdownTimer = setInterval(updateCountdown, 1000);
+
