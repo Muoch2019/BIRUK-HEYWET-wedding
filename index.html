@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,56 +6,70 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#211713">
     <meta name="description" content="Wedding invitation for Biruk and HIWOT, December 25, 2026.">
+
     <title>Biruk &amp; HIWOT | Wedding Invitation</title>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
 <!-- OPENING SCREEN -->
 <section class="opening" id="opening">
     <div class="luxury-frame">
+
         <div class="corner top-left"></div>
         <div class="corner top-right"></div>
         <div class="corner bottom-left"></div>
         <div class="corner bottom-right"></div>
 
         <p class="luxury-overline">THE WEDDING CELEBRATION OF</p>
+
         <div class="luxury-monogram">ሠርግ</div>
         <div class="luxury-divider"><span>✦</span></div>
 
         <h1 class="luxury-names">ብሩክ <i>&amp;</i> ህይወት</h1>
+
         <p class="luxury-tagline">A beautiful beginning to forever</p>
         <p class="luxury-invitation">YOU ARE CORDIALLY INVITED</p>
 
         <button class="luxury-button" type="button" onclick="openInvitation()">
-            <br><span>OPEN INVITATION <br>ይክፈቱት</span>
-            </br>
+            <span>OPEN INVITATION <br>ይክፈቱት</span>
             <span class="button-arrow">→</span>
         </button>
 
         <p class="luxury-footer">WITH LOVE &amp; JOY</p>
     </div>
-    <!-- Studio credit on the opening screen -->
+
     <div class="studio-credit">
         <p class="studio-label">PHOTOGRAPHY &amp; CINEMATIC FILMS</p>
         <h3 class="studio-name">BINI PHOTO STUDIO</h3>
         <a href="tel:0930487757" class="studio-phone">0930487757</a>
     </div>
 </section>
+
+
 <!-- COUNTDOWN -->
 <section class="countdown-section" aria-label="Wedding countdown">
+
     <p class="countdown-label">COUNTING DOWN TO FOREVER</p>
     <h2>Our Special Day</h2>
+
     <div class="countdown">
         <div><span id="days">00</span><small>Days</small></div>
         <div><span id="hours">00</span><small>Hours</small></div>
         <div><span id="minutes">00</span><small>Minutes</small></div>
         <div><span id="seconds">00</span><small>Seconds</small></div>
     </div>
+
 </section>
+
+
 <!-- MUSIC -->
 <audio id="weddingMusic" loop preload="none">
     <source src="music/wedding-song.mp3" type="audio/mpeg">
@@ -62,162 +77,368 @@
 </audio>
 
 <div class="music-player">
-    <button id="musicButton" type="button" aria-label="Play music">▶</button>
+
+    <button id="musicButton" type="button" aria-label="Play music">
+        ▶
+    </button>
+
     <span id="musicLabel" aria-live="polite">Play our song</span>
-    <button id="volumeButton" type="button" aria-label="Mute music">🔊</button>
+
+    <button id="volumeButton" type="button" aria-label="Mute music">
+        🔊
+    </button>
+
 </div>
+
 
 <!-- MAIN INVITATION -->
 <main id="invitation">
-    <section class="hero section">
-        <p class="small-gold">TOGETHER WITH THEIR FAMILIES
 
-            <P>ከቤተስቦ ጋር</P>
-        </p>
+    <!-- HERO -->
+    <section class="hero section">
+
+        <div class="small-gold">
+            <p>TOGETHER WITH THEIR FAMILIES</p>
+            <p>ከቤተስቦ ጋር</p>
+        </div>
+
         <p class="script-text">We are getting married</p>
-        <h1>BIRUK  <span>&amp;</span> Hiwot</h1>
-        <h3>ብሩክ    እና  ህይወት</h3>
+
+        <h1>BIRUK <span>&amp;</span> Hiwot</h1>
+
+        <h3>ብሩክ እና ህይወት</h3>
+
         <div class="gold-line"></div>
+
         <h2>OUR WEDDING DAY</h2>
+
         <p class="event-date">JAN 31, 2027</p>
         <p class="event-date">ጥር 23, 2019</p>
-        <p class="event-time">ከ ቀኑ 7:00 </p>
+
+        <p class="event-time">ከ ቀኑ 7:00</p>
+
         <p class="venue">ADDIS ABABA, ETHIOPIA</p>
-        <p class="venue"><a class="gold-button "href="https://maps.app.goo.gl/z5pSEt46QXArxjSaA?g_st=i&utm_campaign=ac-im">Click EXACT LOCATION (አድራሻዎን ለማየት ይህን ይንኩ )</a></p>
+
+        <p class="venue">
+            <a class="gold-button" href="https://maps.app.goo.gl/z5pSEt46QXArxjSaA?g_st=i&utm_campaign=ac-im">
+                Click EXACT LOCATION (አድራሻዎን ለማየት ይህን ይንኩ )
+            </a>
+        </p>
+
         <p class="amharic">በደስታ እንጋብዛችኋለን!</p>
+
         <a href="#gallery" class="gold-button">EXPLORE OUR STORY</a>
+
     </section>
+
+
+    <!-- COUPLE -->
     <section class="couple-section section">
+
         <p class="small-gold">THE COUPLE</p>
 
-
-
-        
         <h2>Two Hearts, One Journey</h2>
-        <img class="main-couple-photo" src="IMAGES/1.jpg" alt="Biruk and Hiwot" loading="lazy">
+
+        <img
+            class="main-couple-photo"
+            src="IMAGES/1.jpg"
+            alt="Biruk and Hiwot"
+            loading="lazy"
+        >
+
     </section>
+
+
     <!-- GALLERY -->
     <section class="gallery-section section" id="gallery">
-        <p class="small-gold">OUR MEMORIES</p>
-        <h2>Beautiful Moments</h2>
-        <p class="section-description">Every picture tells a part of our story.</p>
 
-        <h3 class="gallery-heading"> PHOTOSHOOT</h3>
+        <p class="small-gold">OUR MEMORIES</p>
+
+        <h2>Beautiful Moments</h2>
+
+        <p class="section-description">
+            Every picture tells a part of our story.
+        </p>
+
+
+        <!-- FIRST SLIDER -->
+        <h3 class="gallery-heading">PHOTOSHOOT</h3>
+
         <div class="slider">
-            <button class="slider-arrow" type="button" aria-label="Previous outdoor photo" onclick="moveSlide('outdoor', -1)">❮</button>
+
+            <button
+                class="slider-arrow"
+                type="button"
+                aria-label="Previous outdoor photo"
+                onclick="moveSlide('outdoor', -1)"
+            >❮</button>
+
             <div class="slider-window">
+
                 <div class="slider-track" id="outdoorTrack">
+
                     <img src="IMAGES/2.jpg" alt="Outdoor photo 1" loading="lazy">
                     <img src="IMAGES/5.jpg" alt="Outdoor photo 2" loading="lazy">
                     <img src="IMAGES/6.jpg" alt="Outdoor photo 3" loading="lazy">
                     <img src="IMAGES/7.jpg" alt="Outdoor photo 4" loading="lazy">
+
                 </div>
+
             </div>
-            <button class="slider-arrow" type="button" aria-label="Next outdoor photo" onclick="moveSlide('outdoor', 1)">❯</button>
+
+            <button
+                class="slider-arrow"
+                type="button"
+                aria-label="Next outdoor photo"
+                onclick="moveSlide('outdoor', 1)"
+            >❯</button>
+
         </div>
+
         <div class="dots" id="outdoorDots" aria-label="Outdoor photo navigation"></div>
 
-        <h3 class="gallery-heading"> PHOTOSHOOT</h3>
+
+        <!-- SECOND SLIDER -->
+        <h3 class="gallery-heading">PHOTOSHOOT</h3>
+
         <div class="slider">
-            <button class="slider-arrow" type="button" aria-label="Previous indoor photo" onclick="moveSlide('indoor', -1)">❮</button>
+
+            <button
+                class="slider-arrow"
+                type="button"
+                aria-label="Previous indoor photo"
+                onclick="moveSlide('indoor', -1)"
+            >❮</button>
+
             <div class="slider-window">
+
                 <div class="slider-track" id="indoorTrack">
+
                     <img src="IMAGES/4.JPG" alt="Indoor photo 1" loading="lazy">
                     <img src="IMAGES/8.JPG" alt="Indoor photo 2" loading="lazy">
                     <img src="IMAGES/9.JPG" alt="Indoor photo 3" loading="lazy">
                     <img src="IMAGES/10.JPG" alt="Indoor photo 4" loading="lazy">
                     <img src="IMAGES/11.JPG" alt="Indoor photo 5" loading="lazy">
+
                 </div>
+
             </div>
-            <button class="slider-arrow" type="button" aria-label="Next indoor photo" onclick="moveSlide('indoor', 1)">❯</button>
+
+            <button
+                class="slider-arrow"
+                type="button"
+                aria-label="Next indoor photo"
+                onclick="moveSlide('indoor', 1)"
+            >❯</button>
+
         </div>
+
         <div class="dots" id="indoorDots" aria-label="Indoor photo navigation"></div>
+
     </section>
 
+
     <!-- LIGHTBOX -->
-    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo preview">
-        <button class="lightbox-close" type="button" aria-label="Close photo preview" onclick="closeLightbox()">×</button>
-        <button class="lightbox-arrow" type="button" aria-label="Previous photo" onclick="changeLightbox(-1)">❮</button>
+    <div
+        class="lightbox"
+        id="lightbox"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Photo preview"
+    >
+
+        <button
+            class="lightbox-close"
+            type="button"
+            aria-label="Close photo preview"
+            onclick="closeLightbox()"
+        >×</button>
+
+        <button
+            class="lightbox-arrow"
+            type="button"
+            aria-label="Previous photo"
+            onclick="changeLightbox(-1)"
+        >❮</button>
+
         <img id="lightboxImage" src="" alt="Gallery preview">
-        <button class="lightbox-arrow" type="button" aria-label="Next photo" onclick="changeLightbox(1)">❯</button>
+
+        <button
+            class="lightbox-arrow"
+            type="button"
+            aria-label="Next photo"
+            onclick="changeLightbox(1)"
+        >❯</button>
+
     </div>
+
 
     <!-- LOCATION -->
     <section class="location-section section" id="location">
+
         <p class="small-gold">JOIN US</p>
+
         <h2>Wedding Location</h2>
+
         <div class="location-card">
+
             <h3>THE WEDDING VENUE</h3>
+
             <p id="venueAddress">Addis Ababa, Ethiopia</p>
+
             <div class="map-placeholder">
+
                 <span>📍</span>
+
                 <p>Our wedding location</p>
+
                 <small>Addis Ababa, Ethiopia</small>
+
             </div>
+
             <div class="location-buttons">
-                <button class="gold-button" type="button" onclick="getDirections()">GET DIRECTIONS</button>
-                <button class="outline-button" type="button" onclick="copyAddress()">COPY ADDRESS</button>
+
+                <button class="gold-button" type="button" onclick="getDirections()">
+                    GET DIRECTIONS
+                </button>
+
+                <button class="outline-button" type="button" onclick="copyAddress()">
+                    COPY ADDRESS
+                </button>
+
             </div>
+
             <div class="calendar-buttons">
-                <button class="outline-button" type="button" onclick="addGoogleCalendar()">GOOGLE CALENDAR</button>
-                <button class="outline-button" type="button" onclick="downloadCalendar()">APPLE / OTHER CALENDAR</button>
+
+                <button class="outline-button" type="button" onclick="addGoogleCalendar()">
+                    GOOGLE CALENDAR
+                </button>
+
+                <button class="outline-button" type="button" onclick="downloadCalendar()">
+                    APPLE / OTHER CALENDAR
+                </button>
+
             </div>
+
         </div>
+
     </section>
+
 
     <!-- SHARE -->
     <section class="share-section section">
+
         <p class="small-gold">SHARE THE JOY</p>
+
         <h2>Celebrate With Us</h2>
-        <button class="gold-button" id="favoriteButton" type="button" onclick="toggleFavorite()">♡ ADD TO FAVORITES</button>
-        <button class="outline-button" type="button" onclick="shareEvent()">SHARE INVITATION</button>
+
+        <button
+            class="gold-button"
+            id="favoriteButton"
+            type="button"
+            onclick="toggleFavorite()"
+        >
+            ♡ ADD TO FAVORITES
+        </button>
+
+        <button
+            class="outline-button"
+            type="button"
+            onclick="shareEvent()"
+        >
+            SHARE INVITATION
+        </button>
+
     </section>
 
-    
 </main>
+
 
 <!-- FINAL THANK YOU -->
 <section class="final-thankyou">
+
     <div class="thankyou-frame">
+
         <p class="thankyou-overline">A DAY TO REMEMBER</p>
+
         <div class="thankyou-symbol">ሠርግ</div>
+
         <div class="thankyou-line"></div>
+
         <h1>የማክበር ሰላምታችንን እያቀረብን የልጃችን</h1>
 
-        <h1> <p class="thankyou-names">የአቶ ብሩክ ገዛኽኝ <br>እና<br> የወ/ሪት ህይወት ግርማ</p></h1><br>
-        <p class="thankyou-message">
-
-
-
-
-
-<h1>የጋብቻ ሥነ-ስርዓት የሚፈጸመው እሁድ ጥር 23/2019 ዓ.ም ስለሆነ በዚሁ ዕለት ከቀኑ በ7፡00 ሰዓት በመኖሪያ ቤታችን ባዘጋጀነው የምሳ ፕሮግራም ላይ ከ_____________ ጋር ተገኝተው የደስታችን ተካፋይ እንዲሆኑ በአክብሮት ጠርተንዎታል።</h1>
-
-
-
-
-
+        <p class="thankyou-names">
+            የአቶ ብሩክ ገዛኽኝ
+            <br>
+            እና
+            <br>
+            የወ/ሪት ህይወት ግርማ
         </p>
-        <p class="thankyou-names"> አክባሪዎ ገዛህኝ ሃይሉ እና ማስረሻ ተኮላ
-</p>
+
+        <div class="thankyou-message">
+
+            <h1>
+                የጋብቻ ሥነ-ስርዓት የሚፈጸመው እሁድ ጥር 23/2019 ዓ.ም
+                ስለሆነ በዚሁ ዕለት ከቀኑ በ7፡00 ሰዓት
+                በመኖሪያ ቤታችን ባዘጋጀነው የምሳ ፕሮግራም ላይ
+                ከ_____________ ጋር ተገኝተው የደስታችን ተካፋይ
+                እንዲሆኑ በአክብሮት ጠርተንዎታል።
+            </h1>
+
+        </div>
+
+        <p class="thankyou-names">
+            አክባሪዎ ገዛህኝ ሃይሉ እና ማስረሻ ተኮላ
+        </p>
+
         <p class="thankyou-footer">WITH LOVE, ALWAYS</p>
-        <button type="button" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">BACK TO TOP ↑</button>
+
+        <button
+            type="button"
+            onclick="window.scrollTo({top: 0, behavior: 'smooth'})"
+        >
+            BACK TO TOP ↑
+        </button>
+
     </div>
+
 </section>
-<!-- STUDIO CREDIT AT THE END OF THE WEBSITE -->
+
+
+<!-- STUDIO CREDIT -->
 <footer class="studio-footer">
+
     <div class="studio-line"></div>
+
     <p class="studio-label">PHOTOGRAPHY &amp; CINEMATIC FILMS</p>
+
     <h3 class="studio-name">BINI PHOTO STUDIO</h3>
+
     <a href="tel:0930487757" class="studio-phone">0930487757</a>
+
     <p class="studio-tagline">CAPTURING YOUR FOREVER</p>
+
     <div class="studio-line"></div>
+
 </footer>
+
+
+<!-- MAIN FOOTER -->
 <footer class="main-footer">
-        <h2>Biruk <span>&amp;</span> Hiwot</h2>
-        <p>Made with Muoch NATI <p class="phone-color">0968233384</p></p>
-        <p class="small-gold">DECEMBER 25, 2026</p>
-    </footer>
+
+    <h2>Biruk <span>&amp;</span> Hiwot</h2>
+
+    <p>
+        Made with Muoch NATI
+        <span class="phone-color">0968233384</span>
+    </p>
+
+    <p class="small-gold">DECEMBER 25, 2026</p>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
 <script src="script.js"></script>
 
 </body>

@@ -1,3 +1,4 @@
+
 /* ==========================================
    Biruk & Hiwot — LUXURY WEDDING INVITATION
    ========================================== */
@@ -518,12 +519,12 @@ h2 {
 
 /* SHARE */
 .share-section { background: var(--dark); }
+
 /* FOOTERS */
- .main-footer {
+.main-footer {
     padding: 60px 20px;
     text-align: center;
     background: var(--dark-deep);
-    text: transform 0; 20px ;
 }
 
 .main-footer h2 {
@@ -680,7 +681,7 @@ h2 {
     to { opacity: 1; transform: translateY(0); }
 }
 
-/*  MOBILE */
+/* MOBILE */
 @media (max-width: 650px) {
     .section { padding: 75px 6%; }
     .hero { min-height: 90vh; }
@@ -711,12 +712,11 @@ h2 {
     .luxury-button { margin-top: 15px; }
     .luxury-footer { bottom: 12px; }
 }
+
 .phone-color {
- color: hsl(0, 0%, 100%);
+    color: hsl(0, 0%, 100%);
 }
-.adress-color{
-      color: hsl(60, 100%, 49%);
 
-
-
+.adress-color {
+    color: hsl(60, 100%, 49%);
 }
