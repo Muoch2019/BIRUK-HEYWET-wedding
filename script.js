@@ -31,6 +31,7 @@ function openInvitation() {
             musicLabel.textContent = "Tap to play our song";
         });
 }
+
 // MUSIC PLAYER
 musicButton.addEventListener("click", async () => {
     if (music.paused) {
@@ -61,7 +62,10 @@ music.addEventListener("pause", () => {
 });
 
 // PHOTO SLIDERS
-const sliders = { outdoor: 0, indoor: 0 };
+const sliders = {
+    outdoor: 0,
+    indoor: 0
+};
 
 function updateSlider(type) {
     const track = document.getElementById(type + "Track");
@@ -70,17 +74,28 @@ function updateSlider(type) {
     if (!track || !dotsContainer) return;
 
     const images = track.querySelectorAll("img");
+
     if (!images.length) return;
 
-    sliders[type] = Math.min(sliders[type], images.length - 1);
-    track.style.transform = `translateX(-${sliders[type] * 100}%)`;
+    sliders[type] = Math.max(
+        0,
+        Math.min(sliders[type], images.length - 1)
+    );
+
+    const currentImage = images[sliders[type]];
+
+    track.style.transform =
+        `translateX(-${currentImage.offsetLeft}px)`;
+
     dotsContainer.innerHTML = "";
 
     images.forEach((image, index) => {
         const dot = document.createElement("button");
+
         dot.type = "button";
-        dot.className = "dot" +
-            (index === sliders[type] ? " active" : "");
+
+        dot.className =
+            "dot" + (index === sliders[type] ? " active" : "");
 
         dot.setAttribute(
             "aria-label",
@@ -98,9 +113,11 @@ function updateSlider(type) {
 
 function moveSlide(type, direction) {
     const track = document.getElementById(type + "Track");
+
     if (!track) return;
 
     const images = track.querySelectorAll("img");
+
     if (!images.length) return;
 
     sliders[type] =
@@ -108,9 +125,6 @@ function moveSlide(type, direction) {
 
     updateSlider(type);
 }
-
-updateSlider("outdoor");
-updateSlider("indoor");
 
 // LIGHTBOX
 let lightboxType = "outdoor";
@@ -208,6 +222,7 @@ function addGoogleCalendar() {
     url.searchParams.set("text", "Kalab & Merry Wedding");
     url.searchParams.set("dates", `${start}/${end}`);
     url.searchParams.set("location", wedding.venue);
+
     url.searchParams.set(
         "details",
         "Join us to celebrate Kalab & Merry!"
@@ -264,6 +279,7 @@ function downloadCalendar() {
 
     URL.revokeObjectURL(url);
 }
+
 // FAVORITES
 function toggleFavorite() {
     const button = document.getElementById("favoriteButton");
@@ -281,9 +297,7 @@ function toggleFavorite() {
         : "♥ ADDED TO FAVORITES";
 }
 
-if (
-    localStorage.getItem("kalabMerryFavorite") === "true"
-) {
+if (localStorage.getItem("kalabMerryFavorite") === "true") {
     document.getElementById("favoriteButton").textContent =
         "♥ ADDED TO FAVORITES";
 }
@@ -314,7 +328,6 @@ async function shareEvent() {
         }
     }
 }
-
 
 // WEDDING COUNTDOWN
 const weddingDate = new Date(
@@ -351,5 +364,16 @@ function updateCountdown() {
 }
 
 updateCountdown();
+
 countdownTimer = setInterval(updateCountdown, 1000);
 
+// INITIALIZE BOTH SLIDERS AFTER PAGE LOAD
+window.addEventListener("load", () => {
+    updateSlider("outdoor");
+    updateSlider("indoor");
+});
+
+window.addEventListener("resize", () => {
+    updateSlider("outdoor");
+    updateSlider("indoor");
+});
