@@ -624,7 +624,7 @@ body:has(.opening:not(.hide)){overflow:hidden}
 .gem{position:absolute;left:62px;top:-17px;width:26px;height:26px;rotate:45deg;background:conic-gradient(#fff,#b9d5e8,#fff,#e8d9b8,#fff);box-shadow:0 0 25px #fff}
 @keyframes spin{from{transform:rotateX(-14deg) rotateY(0)}to{transform:rotateX(-14deg) rotateY(360deg)}}
 @keyframes ringOut{0%{opacity:0;transform:scale(.6)}25%,70%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-35vh) scale(.4);visibility:hidden}}
-.envelope{--w:min(86vw,400px,54svh);width:var(--w);height:calc(var(--w)*.68);position:relative;perspective:1200px;margin-bottom:5vh;animation:rise 1.2s 2.8s both}
+.envelope{--w:min(86vw,400px,54vh);width:var(--w);height:calc(var(--w)*.68);position:relative;perspective:1200px;margin-bottom:5vh;animation:rise 1.2s 2.8s both}
 @keyframes rise{from{opacity:0;transform:translateY(70px) rotateX(18deg)}to{opacity:1;transform:none}}
 .env-back,.env-front,.env-flap{position:absolute;inset:0}
 .env-back{background:#24150d;box-shadow:0 35px 70px #000}
@@ -663,3 +663,5 @@ body:has(.opening:not(.hide)){overflow:hidden}
 .lightbox img{animation:zoomIn .5s}@keyframes zoomIn{from{opacity:0;scale:.94}}
 @media(max-width:650px){#musicLabel{display:none}.lightbox img{max-width:66%}}
 @media(prefers-reduced-motion:reduce){.ring-scene,.wax,.env-flap{display:none}.card{visibility:visible;scale:1;translate:0;z-index:6}.env-front,.env-back{opacity:.18}}
+
+@supports (height:1svh){.envelope{--w:min(86vw,400px,54svh)}}
