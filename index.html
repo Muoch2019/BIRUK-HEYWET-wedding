@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#211713">
-    <meta name="description" content="Wedding invitation for Biruk and HIWOT, December 25, 2026.">
+    <meta name="description" content="Wedding invitation for Biruk and HIWOT, January 31, 2027.">
 
     <title>Biruk &amp; HIWOT | Wedding Invitation</title>
 
@@ -14,45 +14,39 @@
 
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Ethiopic:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+<canvas id="goldDust" aria-hidden="true"></canvas>
+<div id="progress"></div>
+
 <!-- OPENING SCREEN -->
-<section class="opening" id="opening">
-    <div class="luxury-frame">
-
-        <div class="corner top-left"></div>
-        <div class="corner top-right"></div>
-        <div class="corner bottom-left"></div>
-        <div class="corner bottom-right"></div>
-
-        <p class="luxury-overline">THE WEDDING CELEBRATION OF</p>
-
-        <div class="luxury-monogram">ሠርግ</div>
-        <div class="luxury-divider"><span>✦</span></div>
-
-        <h1 class="luxury-names">ብሩክ <i>&amp;</i> ህይወት</h1>
-
-        <p class="luxury-tagline">A beautiful beginning to forever</p>
-        <p class="luxury-invitation">YOU ARE CORDIALLY INVITED</p>
-
-        <button class="luxury-button" type="button" onclick="openInvitation()">
-            <span>OPEN INVITATION <br>ይክፈቱት</span>
-            <span class="button-arrow">→</span>
-        </button>
-
-        <p class="luxury-footer">WITH LOVE &amp; JOY</p>
+<section class="opening" id="opening" aria-label="Wedding invitation">
+    <button class="skip" type="button">Skip intro</button>
+    <div class="ring-scene" aria-hidden="true"><div class="ring" id="ring"><i class="gem"></i></div></div>
+    <div class="envelope">
+        <div class="env-back"></div>
+        <div class="card">
+            <p>The wedding of</p>
+            <h1 class="couple">Biruk <i>&amp;</i> Hiwot</h1>
+            <p class="am">ብሩክ እና ህይወት</p>
+            <p>January 31, 2027</p>
+            <button class="open-btn" type="button" onclick="openInvitation()">OPEN OUR INVITATION<small>ይክፈቱት</small></button>
+        </div>
+        <div class="env-front"></div>
+        <div class="env-flap"></div>
+        <div class="wax">ሠርግ</div>
     </div>
-
     <div class="studio-credit">
         <p class="studio-label">PHOTOGRAPHY &amp; CINEMATIC FILMS</p>
-        <h3 class="studio-name">BINI PHOTO STUDIO</h3>
-        <a href="tel:0930487757" class="studio-phone">0930487757</a>
+        <a href="tel:0930487757" class="studio-phone">BINI PHOTO STUDIO · 0930487757</a>
     </div>
 </section>
 
+<nav class="topnav" aria-label="Sections"><a href="#invitation">Invitation</a><a href="#gallery">Gallery</a><a href="#location">Location</a></nav>
 
 <!-- COUNTDOWN -->
 <section class="countdown-section" aria-label="Wedding countdown">
@@ -99,7 +93,7 @@
 
         <div class="small-gold">
             <p>TOGETHER WITH THEIR FAMILIES</p>
-            <p>ከቤተስቦ ጋር</p>
+            <p>ከቤተሰቦቻቸው ጋር</p>
         </div>
 
         <p class="script-text">We are getting married</p>
@@ -178,9 +172,9 @@
                 <div class="slider-track" id="outdoorTrack">
 
                     <img src="IMAGES/2.jpg" alt="Outdoor photo 1" loading="lazy">
-                    <img src="IMAGES/5.jpg" alt="Outdoor photo 2" loading="lazy">
-                    <img src="IMAGES/6.jpg" alt="Outdoor photo 3" loading="lazy">
-                    <img src="IMAGES/7.jpg" alt="Outdoor photo 4" loading="lazy">
+                    <img src="IMAGES/5.JPG" alt="Outdoor photo 2" loading="lazy">
+                    <img src="IMAGES/6.JPG" alt="Outdoor photo 3" loading="lazy">
+                    <img src="IMAGES/7.JPG" alt="Outdoor photo 4" loading="lazy">
 
                 </div>
 
@@ -219,6 +213,7 @@
                     <img src="IMAGES/9.JPG" alt="Indoor photo 3" loading="lazy">
                     <img src="IMAGES/10.JPG" alt="Indoor photo 4" loading="lazy">
                     <img src="IMAGES/11.JPG" alt="Indoor photo 5" loading="lazy">
+<img src="IMAGES/12.JPG" alt="Studio portrait" loading="lazy">
 
                 </div>
 
@@ -381,7 +376,7 @@
                 የጋብቻ ሥነ-ስርዓት የሚፈጸመው እሁድ ጥር 23/2019 ዓ.ም
                 ስለሆነ በዚሁ ዕለት ከቀኑ በ7፡00 ሰዓት
                 በመኖሪያ ቤታችን ባዘጋጀነው የምሳ ፕሮግራም ላይ
-                ከ_____________ ጋር ተገኝተው የደስታችን ተካፋይ
+                ከ<span id="guestName">_____________</span> ጋር ተገኝተው የደስታችን ተካፋይ
                 እንዲሆኑ በአክብሮት ጠርተንዎታል።
             </h1>
 
@@ -429,17 +424,18 @@
     <h2>Biruk <span>&amp;</span> Hiwot</h2>
 
     <p>
-        Made with Muoch NATI
+        Made with love by NATI
         <span class="phone-color">0968233384</span>
     </p>
 
-    <p class="small-gold">DECEMBER 25, 2026</p>
+    <p class="small-gold">JANUARY 31, 2027</p>
 
 </footer>
 
 
 <!-- JAVASCRIPT -->
 <script src="script.js"></script>
+
 
 </body>
 </html>

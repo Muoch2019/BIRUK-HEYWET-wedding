@@ -1,0 +1,57 @@
+:root{--dark:#2a0a10;--dark-deep:#160408;--brown:#3d0f18;--cream:#fbf1de;--gold:#dcb665;--gold-light:#f4dda0;--muted:#d5bcae;
+--foil:linear-gradient(110deg,#9c7330 0%,#f8e7ad 25%,#c99a45 45%,#fff3c9 65%,#a67c34 100%)}
+body{font-family:'Montserrat','Noto Serif Ethiopic',sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:'Cormorant Garamond','Noto Serif Ethiopic',serif}
+#goldDust{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:1001}
+#progress{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--foil);transform-origin:left;transform:scaleX(0);z-index:1002}
+.section h2,.hero h1,.luxury-names,.main-footer h2{background:var(--foil);background-size:220% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:studioShimmer 7s linear infinite}
+.hero h1 span,.luxury-names i,.main-footer span:not(.phone-color){-webkit-text-fill-color:var(--gold)}
+
+/* opening: velvet doors */
+.opening{background:none;transition:visibility 0s 1.7s}
+.opening::before,.opening::after{content:"";position:absolute;top:0;bottom:0;width:50.2%;background:repeating-linear-gradient(90deg,#2a0810 0,#5a1422 45px,#2a0810 90px);transition:transform 1.5s cubic-bezier(.7,0,.25,1) .15s;z-index:-1}
+.opening::before{left:0;border-right:1px solid var(--gold)}.opening::after{right:0;border-left:1px solid var(--gold)}
+.opening.hide{opacity:1}
+.opening.hide::before{transform:translateX(-101%)}.opening.hide::after{transform:translateX(101%)}
+.opening>*{transition:opacity .4s}.opening.hide>*{opacity:0}
+.luxury-frame{background:#1a050acc;border:2px solid var(--gold);border-radius:340px 340px 4px 4px;box-shadow:0 0 70px #000a,inset 0 0 0 7px #1a050a,inset 0 0 0 8px #dcb66577;max-width:540px;min-height:0;padding:55px 20px 60px}
+.corner.top-left,.corner.top-right{display:none}
+.luxury-overline{margin-bottom:18px}
+.seal{position:relative;width:clamp(110px,22vh,180px);aspect-ratio:1;border-radius:50%;padding:5px;background:var(--foil);box-shadow:0 0 35px #dcb66566}
+.seal img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;border-radius:50%}
+.seal b{position:absolute;bottom:-12px;left:50%;translate:-50%;background:var(--foil);color:#2a0a10;padding:2px 18px;border-radius:20px;font:700 17px 'Noto Serif Ethiopic',serif}
+.luxury-divider{margin:24px 0 14px}.luxury-divider span{background:#1a050a}
+.luxury-invitation{margin-top:16px}
+.luxury-button{border-radius:40px;animation:glow 2.4s ease-in-out infinite}
+@keyframes glow{50%{box-shadow:0 0 30px #f4dda099}}
+
+/* hero with photo */
+.hero{position:relative;isolation:isolate;overflow:hidden;background:none}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:url(IMAGES/4.jpg) center/cover;animation:kenburns 18s ease-in-out infinite alternate}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#1a050ad0,#2a0a10b8 50%,#2a0a10)}
+@keyframes kenburns{to{transform:scale(1.15)}}
+.countdown-section{background:radial-gradient(circle,#fffaf0,#eeddbb)}
+.countdown div{width:96px;min-width:0;aspect-ratio:3/4;border-radius:60px 60px 6px 6px;background:#3d0f18;border:2px solid #c99a45;box-shadow:0 0 0 4px #f8eccf,0 14px 25px #3d0f1844;display:flex;flex-direction:column;justify-content:center}
+.countdown span{color:#f4dda0}.countdown small{color:#fbf1de}
+@media(max-width:450px){.countdown{gap:9px;flex-wrap:nowrap}.countdown div{width:72px;padding:12px 4px}.countdown span{font-size:28px}}
+
+.section{background-image:radial-gradient(#dcb6651c 1px,transparent 1.5px);background-size:26px 26px}
+.gold-button,.outline-button{border-radius:40px}
+.gold-button{background:var(--foil);color:#2a0a10}.gold-button:hover{color:#2a0a10;filter:brightness(1.12)}
+.main-couple-photo{width:min(400px,88%);height:auto;aspect-ratio:2/3;border-radius:220px 220px 6px 6px;border:2px solid var(--gold);padding:9px;box-shadow:0 30px 60px #0009}
+.slider-window{max-width:600px;border:1px solid var(--gold);padding:8px;box-shadow:0 25px 55px #000a}
+.slider-track img{height:auto;aspect-ratio:3/4;object-fit:contain;background:#12030699;border:0}
+.location-card{border-radius:200px 200px 8px 8px;padding-top:70px;box-shadow:inset 0 0 0 7px var(--dark),inset 0 0 0 8px #dcb66577}
+
+/* invitation letter */
+.thankyou-frame{background:#fbf3e2;color:#3d0f18;border:3px double #b8893b;outline:1px solid var(--gold);box-shadow:0 30px 80px #000b}
+.thankyou-frame h1{font-size:clamp(20px,4vw,28px);line-height:1.7}
+.thankyou-message{max-width:620px;line-height:1.9;font-style:normal;color:#3d0f18;margin-top:25px}
+.thankyou-message h1{font:300 17px/2.2 'Noto Serif Ethiopic',serif}
+.thankyou-names,.thankyou-symbol{color:#8a5f1d}
+.thankyou-frame button{color:#7a5218}
+#guestName{color:#8a5f1d;font-weight:700}
+
+.lightbox{z-index:1003}
+.reveal{opacity:0;transform:translateY(30px);transition:1s}.reveal.seen{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}#goldDust{display:none}.reveal{opacity:1;transform:none}}
