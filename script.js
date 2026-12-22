@@ -84,8 +84,8 @@ function updateSlider(type) {
 
     const currentImage = images[sliders[type]];
 
-    track.style.transform =
-        `translateX(-${currentImage.offsetLeft}px)`;
+   track.style.transform =
+    `translateX(-${sliders[type] * 100}%)`;
 
     dotsContainer.innerHTML = "";
 
